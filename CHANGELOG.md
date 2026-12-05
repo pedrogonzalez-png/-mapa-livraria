@@ -1,3 +1,11 @@
+# Versão 1.3.0 — catálogo e scanner ISBN
+
+- Leitura EAN-13 pela câmera quando BarcodeDetector estiver disponível, entrada manual alternativa.
+- Cadastro local contínuo; consulta Open Library e Google Books; ISBN pendente se não identificado.
+- Pesquisa por título, autor e ISBN, localizações múltiplas, bancada/estoque, navegação à prateleira.
+- Catálogo local separado do mapa e do estoque oficial. Exportação/importação por mesclagem, sem sincronização automática entre aparelhos.
+- Câmera, APIs reais e instalação Android ainda precisam ser testadas no dispositivo.
+
 # Versão 1.2.0 — histórico do mapa
 
 - Histórico local de até 30 alterações, limitado também pelo tamanho dos dados.
