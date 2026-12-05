@@ -1,3 +1,11 @@
+# Versão 1.4.0 — organização automática por categoria
+
+- Modo padrão no scanner geral: categoria e regra (sobrenome ou título), sem exigir prateleira.
+- Categorias personalizadas, organização alfabética, sugestões calculadas conforme mapa atual e filtro de catálogo.
+- Localização física confirmada continua disponível; sugestões nunca são convertidas em estoque ou posição confirmada.
+- ISBNs e posições antigas preservados; novas categorias exportadas e mescladas com o catálogo.
+- Sobrenome inferido dos metadados; pode exigir correção manual. Ordenação de mangás usa título com ordem numérica quando volume consta no título.
+
 # Versão 1.3.1 — cadastro em lote
 
 - ISBN e posição salvos imediatamente; consulta de títulos em fila independente, sem bloquear a câmera.
