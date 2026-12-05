@@ -16,3 +16,5 @@ button,input,select{font:inherit;min-height:48px;border:1px solid var(--border);
 @media(min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.minirow{height:31px}.wrap{padding-left:24px;padding-right:24px}}
 @media(max-width:350px){.wrap{padding-left:12px;padding-right:12px}.tile{padding:9px}.brandmark{width:32px;height:32px}.brand h1{font-size:18px}.boundary-fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 48px 48px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.history-list{margin-top:16px}.history-entry{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid var(--border)}.history-entry>div{min-width:0;flex:1}.history-entry h3{font-size:15px;overflow-wrap:anywhere;margin-bottom:4px}.history-entry button{flex:none;color:var(--accent)}.history-entry:first-child{border-top:1px solid var(--border)}
