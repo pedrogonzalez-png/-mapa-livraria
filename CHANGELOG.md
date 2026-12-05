@@ -1,3 +1,8 @@
+# Versão 1.4.2 — estantes 06 e 07
+
+- Adiciona duas estantes de literatura estrangeira, seis prateleiras cada, com limites aproximados pelas fotos e marcadores físicos. Letras finais não legíveis e área de transição para nacional permanecem sem classificação, sem inventar posições.
+- A rotina existente de novas estantes padrão adiciona as duas aos mapas instalados sem sobrescrever estantes existentes ou duplicar números.
+
 # Versão 1.4.1 — estante 05 completa
 
 - Estante 05, literatura estrangeira: M 200, N 294, O 315, P 450, Q 477, R 600, a partir da foto fornecida. Limites aproximados e letras P/Q/R inferidas pela sequência e lombadas.
