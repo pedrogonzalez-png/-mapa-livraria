@@ -1,3 +1,8 @@
+# Versão 1.4.1 — estante 05 completa
+
+- Estante 05, literatura estrangeira: M 200, N 294, O 315, P 450, Q 477, R 600, a partir da foto fornecida. Limites aproximados e letras P/Q/R inferidas pela sequência e lombadas.
+- Migração única da configuração original incompleta, com histórico; estantes editadas manualmente, excluídas e demais dados são preservados.
+
 # Versão 1.4.0 — organização automática por categoria
 
 - Modo padrão no scanner geral: categoria e regra (sobrenome ou título), sem exigir prateleira.
