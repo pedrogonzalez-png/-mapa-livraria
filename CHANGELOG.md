@@ -1,3 +1,11 @@
+# Versão 1.3.1 — cadastro em lote
+
+- ISBN e posição salvos imediatamente; consulta de títulos em fila independente, sem bloquear a câmera.
+- Navegação entre prateleiras em um toque, local mantido durante a sessão e ao reabrir o scanner no mesmo uso do app.
+- Contador de novas localizações, últimas leituras, vibração e lista de ISBNs colados.
+- Consulta coletiva de títulos pendentes; retomada ao reconectar ou abrir scanner. Sem duplicar título/localização.
+- Dados existentes e contrato de integração preservados. Câmera e APIs reais ainda precisam de validação no Android.
+
 # Versão 1.3.0 — catálogo e scanner ISBN
 
 - Leitura EAN-13 pela câmera quando BarcodeDetector estiver disponível, entrada manual alternativa.
