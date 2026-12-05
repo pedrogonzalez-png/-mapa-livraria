@@ -1,3 +1,8 @@
+# Versão 1.4.3 — estante 07 corrigida
+
+- T/U/V/W/X/Y conforme captura; Y até 14% e Z até 30% da quarta prateleira. Restante identificado como literatura nacional (NAC), não como letra N nem posição de literatura estrangeira.
+- Migração única da estante 07 de seis prateleiras, com histórico; demais estantes e catálogo preservados.
+
 # Versão 1.4.2 — estantes 06 e 07
 
 - Adiciona duas estantes de literatura estrangeira, seis prateleiras cada, com limites aproximados pelas fotos e marcadores físicos. Letras finais não legíveis e área de transição para nacional permanecem sem classificação, sem inventar posições.
